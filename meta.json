@@ -1,0 +1,9 @@
+{
+  "name": "QR Anything",
+  "subdomain": "qr.michels.world",
+  "tagline": "Give me a Quick Response!",
+  "description": "Erstellt stylische, markenfähige QR-Codes mit Logo, Rahmen und Titel – direkt im Browser, inkl. Scan-Test.",
+  "icon": "/icons/logo.svg",
+  "version": "0.1.9",
+  "tags": ["qr-code", "generator", "branding"]
+}
